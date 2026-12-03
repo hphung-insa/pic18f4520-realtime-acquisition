@@ -1,0 +1,16 @@
+# MPLAB X / XC8 build artifacts
+build/
+dist/
+nbproject/private/
+*.o
+*.p1
+*.d
+*.hex
+*.elf
+*.cof
+*.map
+*.sym
+
+# OS generated files
+.DS_Store
+Thumbs.db
